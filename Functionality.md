@@ -17,6 +17,7 @@
 * `-o` "Output file"
 * `-s` "Column separator" (default: " ")
 * `-a` "packet size" (range: 512 - 32767; default: "4096" {default for .NET SqlConnection = "8000"!})
+* `-u` encode output file as "Unicode" (UTF-16 Little Endian)
 * `-?` / `-help` / (no command-line options) Display usage
 
 **Functionality unique to SimpleSqlExec:**
@@ -35,12 +36,10 @@
   * `-c` "batch separator" (default: "GO")
   * `-b` Batch Abort
 * `-f` codepage | i:codepage[,o:codepage] | o:codepage[,i:codepage] Input / Output file code pages
-* `-u` encode output file as "Unicode" (UTF-16 Little Endian)
 
 **Functionality unique to SimpleSqlExec:**
 
 * `-ef` "Error File"
-* write to Messages File as each message comes in
 
 
 ## Backlog
