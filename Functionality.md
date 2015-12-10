@@ -18,6 +18,7 @@
 * `-s` "Column separator" (default: " ")
 * `-a` "packet size" (range: 512 - 32767; default: "4096" {default for .NET SqlConnection = "8000"!})
 * `-u` encode output file as "Unicode" (UTF-16 Little Endian)
+* `-i` "input_file[,input_file2...]"
 * `-?` / `-help` / (no command-line options) Display usage
 
 **Functionality unique to SimpleSqlExec:**
