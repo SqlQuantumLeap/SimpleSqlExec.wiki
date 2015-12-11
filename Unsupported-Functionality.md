@@ -9,6 +9,7 @@ The options listed below won't ever be supported in SimpleSqlExec due to being e
 * `-z "new_password"`
 * `-Z "new_password"`
 * `-k [1 | 2]`
+* `-R` localize numeric, currency, date, and time columns based on the client’s locale
 * `-w column_width`
 * `-W`
 * `-y variable_length_type_display_width`
@@ -20,6 +21,7 @@ The options listed below won't ever be supported in SimpleSqlExec due to being e
 * `Context Connection`
 * `MultipleActiveResultSets`
 * `Persist Security Info` / `PersistSecurityInfo`
+* `Connection Lifetime` (or `Load Balance Timeout`)
 * `Max Pool Size`
 * `Min Pool Size`
 * `Pooling`
