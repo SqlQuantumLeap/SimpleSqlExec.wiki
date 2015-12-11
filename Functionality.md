@@ -34,9 +34,10 @@
 **Functionality mirroring SQLCMD behavior:**
 
 * Support for multiple batches
-  * `-c` "batch separator" (default: "GO")
+  * `-c "batch separator"` (default: "GO")
   * `-b` Batch Abort
-* `-f` codepage | i:codepage[,o:codepage] | o:codepage[,i:codepage] Input / Output file code pages
+* `-f codepage | i:codepage[,o:codepage] | o:codepage[,i:codepage]` Input / Output file code pages
+* `-A` DAC connection
 
 **Functionality unique to SimpleSqlExec:**
 
@@ -46,5 +47,13 @@
 ## Backlog
 
 * SQLCMD commands (e.g. `:r` to read in a file)
-* multiple input files via `-i`
+  * `-X[1]` Disables "ED" and "!!" SQLCMD commands
 * Passing in variables (`-v` option for SQLCMD)
+* `-x` ignore scripting variables
+* `-h` headers 
+* `-m error_level`
+* `-V error_severity_level`
+* `-p[1]`
+* ?? `-r[0 | 1]` Redirects the error message output
+* ?? `-R`
+* ?? `-e` Writes input scripts to stdout
