@@ -18,24 +18,25 @@
 * `-s` "Column separator" (default: " ")
 * `-a` "packet size" (range: 512 - 32767; default: "4096" {default for .NET SqlConnection = "8000"!})
 * `-u` encode output file as "Unicode" (UTF-16 Little Endian)
-* `-i` "input_file[,input_file2...]"
+* `-i` "Input file[,input file2...]"
+* `-c` "Batch terminator" (default: "GO")
 * `-?` / `-help` / (no command-line options) Display usage
 
 **Functionality unique to SimpleSqlExec:**
 
-* `-an` "Application name" (default: "Simple SQL Exec")
-* `-cs` "Connection string"
-* `-ra` "Rows Affected file path or User environment variable name"
-* `-mf` "Messages File"
-* `-oh` "Output file handling" (OverWrite, Append, or Error)
+* `-ad "Attach DB filename"`
+* `-an "Application name"` (default: "Simple SQL Exec")
+* `-cs "Connection string"`
+* `-ra "Rows Affected file path or User environment variable name"`
+* `-mf "Messages file"`
+* `-oh "Output file handling"` (OverWrite, Append, or Error)
+* `-debug "Debug info file"`
 
 ## Near-Term Functionality
 
 **Functionality mirroring SQLCMD behavior:**
 
-* Support for multiple batches
-  * `-c "batch separator"` (default: "GO")
-  * `-b` Batch Abort
+* `-b` Batch Abort
 * `-f codepage | i:codepage[,o:codepage] | o:codepage[,i:codepage]` Input / Output file code pages
 * `-A` DAC connection
 
