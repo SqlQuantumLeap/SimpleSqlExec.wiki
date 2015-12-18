@@ -70,6 +70,6 @@ Here are some examples of running **SimpleSqlExec** that show some of the differ
 
       3
 
-  You can obtain **GetEnvironmentVariable.exe** (another free product from Sql Quantum Leap, and which can also retrieve the current value of a Machine-level environment variable) from the following GitHub repository:
+  You can obtain **GetEnvironmentVariable.exe** (another free product from Sql Quantum Leap, and which can also retrieve the current value of Machine-level environment variables) from the following GitHub repository:
 
   [SqlQuantumLeap / GetEnvironmentVariable](../../GetEnvironmentVariable/releases)
